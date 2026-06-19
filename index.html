@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aprende Java con NetBeans desde Cero</title>
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f8;
+    color: #2c2c2c;
+    line-height: 1.6;
+  }
+
+  header {
+    background-color: #2d5d8b;
+    color: #ffffff;
+    padding: 30px 20px;
+    text-align: center;
+  }
+
+  header h1 {
+    font-size: 28px;
+    margin-bottom: 8px;
+  }
+
+  header p {
+    font-size: 16px;
+    color: #e2ecf5;
+  }
+
+  nav {
+    background-color: #244c72;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  nav a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 14px 18px;
+    font-size: 15px;
+  }
+
+  nav a:hover {
+    background-color: #2d5d8b;
+  }
+
+  main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+
+  section {
+    background-color: #ffffff;
+    border: 1px solid #dde3e8;
+    border-radius: 6px;
+    padding: 25px;
+    margin-bottom: 25px;
+  }
+
+  section h2 {
+    color: #2d5d8b;
+    border-bottom: 2px solid #e2ecf5;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+    font-size: 22px;
+  }
+
+  section h3 {
+    color: #244c72;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-size: 18px;
+  }
+
+  ol, ul {
+    margin-left: 22px;
+    margin-bottom: 12px;
+  }
+
+  li {
+    margin-bottom: 8px;
+  }
+
+  p {
+    margin-bottom: 12px;
+  }
+
+  .video-wrapper {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%; /* proporción 16:9 */
+    margin: 20px 0;
+    border-radius: 6px;
+    overflow: hidden;
+    border: 1px solid #dde3e8;
+  }
+
+  .video-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+
+  .nota {
+    background-color: #eef4fa;
+    border-left: 4px solid #2d5d8b;
+    padding: 12px 15px;
+    border-radius: 4px;
+    font-size: 15px;
+  }
+
+  code {
+    background-color: #eef0f2;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-family: "Courier New", monospace;
+    font-size: 14px;
+  }
+
+  pre {
+    background-color: #2c2c2c;
+    color: #f4f6f8;
+    padding: 15px;
+    border-radius: 6px;
+    overflow-x: auto;
+    margin: 12px 0;
+    font-size: 14px;
+  }
+
+  pre code {
+    background-color: transparent;
+    padding: 0;
+    color: #f4f6f8;
+  }
+
+  .ejercicio {
+    background-color: #f9f9f6;
+    border: 1px solid #e3e0d5;
+    border-radius: 6px;
+    padding: 15px;
+    margin-bottom: 15px;
+  }
+
+  .ejercicio h4 {
+    color: #8a5a00;
+    margin-bottom: 8px;
+  }
+
+  footer {
+    text-align: center;
+    padding: 20px;
+    color: #6b7280;
+    font-size: 14px;
+  }
+
+  a {
+    color: #2d5d8b;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+  }
+
+  table, th, td {
+    border: 1px solid #dde3e8;
+  }
+
+  th, td {
+    padding: 8px 12px;
+    text-align: left;
+  }
+
+  th {
+    background-color: #eef4fa;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Aprende Java con NetBeans desde Cero</h1>
+  <p>Una guía sencilla con videos en español para empezar a programar</p>
+</header>
+
+<nav>
+  <a href="#instalacion">Instalación</a>
+  <a href="#primeros-pasos">Primeros pasos</a>
+  <a href="#ejercicios">Ejercicios</a>
+  <a href="#conceptos">Conceptos básicos</a>
+</nav>
+
+<main>
+
+  <!-- SECCIÓN 1: INSTALACIÓN -->
+  <section id="instalacion">
+    <h2>1. Instalación de NetBeans y Java (JDK)</h2>
+
+    <p>Antes de programar en Java necesitas dos cosas instaladas en tu computadora: el <strong>JDK</strong> (Java Development Kit, el motor que entiende y ejecuta el código Java) y <strong>NetBeans</strong> (el programa donde vas a escribir tu código, llamado IDE).</p>
+
+    <h3>Pasos para instalar</h3>
+    <ol>
+      <li>Entra a la página oficial de Java y descarga el JDK (versión recomendada: JDK 17 o superior, es gratuita).</li>
+      <li>Ejecuta el instalador del JDK y sigue las opciones por defecto (Siguiente, Siguiente, Instalar).</li>
+      <li>Entra a la página oficial de Apache NetBeans y descarga el instalador para tu sistema operativo (Windows, macOS o Linux).</li>
+      <li>Ejecuta el instalador de NetBeans, acepta los términos y deja la ruta de instalación por defecto.</li>
+      <li>Espera a que termine la instalación y abre NetBeans para comprobar que se inició correctamente.</li>
+      <li>Verifica que NetBeans reconoce el JDK: ve a <code>Tools &gt; Java Platforms</code> y confirma que aparece la versión instalada.</li>
+    </ol>
+
+    <div class="nota">
+      <strong>Consejo:</strong> instala primero el JDK y después NetBeans. Si lo haces en el orden contrario, NetBeans puede no detectar el JDK y tendrás que indicarle la ruta manualmente.
+    </div>
+
+    <h3>Video tutorial de instalación (en español)</h3>
+    <div class="video-wrapper">
+      <iframe src="https://www.youtube.com/embed/q51BYZSGVUI" title="Instalación de NetBeans y JDK paso a paso" allowfullscreen></iframe>
+    </div>
+    <p>Si el video no está en español, recuerda que puedes activar los subtítulos en español automáticos desde el ícono de configuración (engranaje) dentro del reproductor de YouTube.</p>
+  </section>
+
+  <!-- SECCIÓN 2: PRIMEROS PASOS -->
+  <section id="primeros-pasos">
+    <h2>2. Primeros pasos en NetBeans</h2>
+
+    <p>Una vez instalado todo, es hora de crear tu primer proyecto y tu primer programa.</p>
+
+    <h3>Crear tu primer proyecto</h3>
+    <ol>
+      <li>Abre NetBeans.</li>
+      <li>Ve al menú <code>File &gt; New Project</code> (Archivo &gt; Proyecto Nuevo).</li>
+      <li>Selecciona la categoría <code>Java with Ant</code> o <code>Java with Maven</code> y luego <code>Java Application</code>.</li>
+      <li>Dale un nombre a tu proyecto, por ejemplo <code>MiPrimerPrograma</code>, y elige una carpeta donde guardarlo.</li>
+      <li>Haz clic en <code>Finish</code>. NetBeans creará automáticamente la estructura del proyecto.</li>
+    </ol>
+
+    <h3>Tu primer programa: "Hola Mundo"</h3>
+    <p>Dentro del archivo principal que se generó, escribe lo siguiente:</p>
+    <pre><code>public class MiPrimerPrograma {
+    public static void main(String[] args) {
+        System.out.println("¡Hola, Mundo!");
+    }
+}</code></pre>
+
+    <p>Para ejecutar el programa, presiona el botón verde de <strong>Run</strong> (Ejecutar) en la barra superior, o usa la tecla <code>F6</code>. El resultado aparecerá en la pestaña de salida (Output), en la parte inferior de la pantalla.</p>
+
+    <div class="nota">
+      Si ves el mensaje <em>"¡Hola, Mundo!"</em> en la consola, ¡felicidades! Tu entorno está funcionando correctamente y ya puedes empezar a programar.
+    </div>
+  </section>
+
+  <!-- SECCIÓN 3: EJERCICIOS -->
+  <section id="ejercicios">
+    <h2>3. Ejemplos y ejercicios para practicar</h2>
+    <p>La mejor forma de aprender a programar es practicando. Aquí tienes algunos ejercicios ordenados de menor a mayor dificultad.</p>
+
+    <div class="ejercicio">
+      <h4>Ejercicio 1: Mostrar tu nombre</h4>
+      <p>Escribe un programa que muestre en consola tu nombre y tu edad usando dos líneas de <code>System.out.println</code>.</p>
+    </div>
+
+    <div class="ejercicio">
+      <h4>Ejercicio 2: Suma de dos números</h4>
+      <p>Crea dos variables de tipo <code>int</code> con valores numéricos, súmalas y muestra el resultado en pantalla.</p>
+      <pre><code>int numero1 = 5;
+int numero2 = 8;
+int suma = numero1 + numero2;
+System.out.println("La suma es: " + suma);</code></pre>
+    </div>
+
+    <div class="ejercicio">
+      <h4>Ejercicio 3: Par o impar</h4>
+      <p>Pide un número y usa un condicional <code>if</code> para indicar si es par o impar (pista: usa el operador <code>%</code>, que da el residuo de una división).</p>
+    </div>
+
+    <div class="ejercicio">
+      <h4>Ejercicio 4: Tabla de multiplicar</h4>
+      <p>Usa un bucle <code>for</code> para imprimir la tabla de multiplicar del número que elijas, del 1 al 10.</p>
+    </div>
+
+    <div class="ejercicio">
+      <h4>Ejercicio 5: Calculadora simple</h4>
+      <p>Crea un programa que sume, reste, multiplique y divida dos números, mostrando los cuatro resultados.</p>
+    </div>
+
+    <p>Te recomiendo intentar resolver cada ejercicio por tu cuenta antes de ver la solución en algún video o tutorial. Equivocarte es parte normal del aprendizaje.</p>
+  </section>
+
+  <!-- SECCIÓN 4: CONCEPTOS BÁSICOS -->
+  <section id="conceptos">
+    <h2>4. Conceptos básicos de Java</h2>
+
+    <h3>Variables y tipos de datos</h3>
+    <p>Una variable es un espacio en memoria donde guardamos un valor. Los tipos más comunes son:</p>
+    <table>
+      <tr>
+        <th>Tipo</th>
+        <th>Uso</th>
+        <th>Ejemplo</th>
+      </tr>
+      <tr>
+        <td><code>int</code></td>
+        <td>Números enteros</td>
+        <td><code>int edad = 20;</code></td>
+      </tr>
+      <tr>
+        <td><code>double</code></td>
+        <td>Números decimales</td>
+        <td><code>double precio = 19.99;</code></td>
+      </tr>
+      <tr>
+        <td><code>String</code></td>
+        <td>Texto</td>
+        <td><code>String nombre = "Ana";</code></td>
+      </tr>
+      <tr>
+        <td><code>boolean</code></td>
+        <td>Verdadero o falso</td>
+        <td><code>boolean activo = true;</code></td>
+      </tr>
+    </table>
+
+    <h3>Condicionales</h3>
+    <p>Permiten que el programa tome decisiones según se cumpla o no una condición.</p>
+    <pre><code>if (edad >= 18) {
+    System.out.println("Eres mayor de edad");
+} else {
+    System.out.println("Eres menor de edad");
+}</code></pre>
+
+    <h3>Bucles (ciclos)</h3>
+    <p>Sirven para repetir una acción varias veces sin escribir el mismo código una y otra vez.</p>
+    <pre><code>for (int i = 1; i <= 5; i++) {
+    System.out.println("Número: " + i);
+}</code></pre>
+
+    <h3>Métodos</h3>
+    <p>Un método es un bloque de código con un nombre, que puede recibir datos y devolver un resultado. Sirve para organizar y reutilizar código.</p>
+    <pre><code>public static int sumar(int a, int b) {
+    return a + b;
+}</code></pre>
+
+    <h3>Clases y objetos</h3>
+    <p>Java es un lenguaje orientado a objetos. Una <strong>clase</strong> es como un molde, y un <strong>objeto</strong> es algo creado a partir de ese molde.</p>
+    <pre><code>public class Perro {
+    String nombre;
+
+    public void ladrar() {
+        System.out.println(nombre + " dice: ¡Guau!");
+    }
+}</code></pre>
+
+    <div class="nota">
+      No te preocupes si no entiendes todo de inmediato. Estos conceptos se aprenden mejor practicando poco a poco con los ejercicios de la sección anterior.
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>Página creada para aprender Java con NetBeans desde cero &middot; Practica todos los días un poco</p>
+</footer>
+
+</body>
+</html>
